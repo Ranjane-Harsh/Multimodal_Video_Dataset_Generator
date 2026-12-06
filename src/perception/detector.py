@@ -110,10 +110,10 @@ class PerceptionEngine:
             detections.append(DetectionResult(
                 track_id=track_id,
                 class_id=class_id,
-                class_name=class_id,
+                class_name=class_name,
                 confidence=conf_val,
                 bbox_xyxy=xyxy,
-                centriod_xy=(cx, cy),
+                centroid_xy=(cx, cy),
                 mask_binary=mask_binary
             ))
 
